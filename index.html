@@ -3,111 +3,159 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>arbagjava - Portfolio Khayalan</title>
-  <link rel="stylesheet" href="style.css">
+  <title>arbagjava — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <nav>
-    <div class="logo">arbagjava<span>.khayalan</span></div>
-    <div class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#about">Tentang</a>
-      <a href="#projects">Project Fiksi</a>
-      <a href="#contact">Kontak Palsu</a>
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo">arbagjava</a>
+      <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <!-- HERO -->
-  <section id="home" class="hero">
-    <div class="badge">⚠️ 100% PORTFOLIO FIKSI - BUKAN ORANG BENERAN</div>
-    <h1>Halo, gue <span>arbagjava</span></h1>
-    <p class="subtitle">Tukang Ngoding Khayalan | Spesialis Bikin Web Yang Belum Tentu Jalan</p>
-    <p class="desc">
-      Gue tinggal di Jalan Khayalan No. 999, Kota Imajinasi, Planet Bumi Bagian Khayalan.
-      Gue suka ngoding dari HP, sambil rebahan, sambil ngeluh.
-      Semua yang ada di web ini adalah karangan. Jangan ditiru, jangan dipercaya, jangan dilamar.
-    </p>
-    <div class="buttons">
-      <a href="#projects" class="btn-primary">Lihat Project Ngasal</a>
-      <a href="#contact" class="btn-secondary">Hubungi (Gak Bakal Dibales)</a>
-    </div>
-    <div class="stats">
-      <div><b>999+</b><span>Project Khayalan</span></div>
-      <div><b>0</b><span>Client Beneran</span></div>
-      <div><b>100%</b><span>Ngasal</span></div>
-    </div>
-  </section>
+  <main class="container">
 
-  <!-- ABOUT -->
-  <section id="about" class="section">
-    <h2>Tentang Gue (Versi Palsu)</h2>
-    <div class="about-box">
-      <p><b>Nama:</b> arbagjava (bukan nama KTP)</p>
-      <p><b>Umur:</b> 19 tahun khayalan, 100 tahun pengalaman rebahan</p>
-      <p><b>Pendidikan:</b> Universitas Khayalan Nusantara, Jurusan Sistem Informasi Khayalan, Angkatan 2099</p>
-      <p><b>Skill:</b> HTML, CSS, JavaScript, PHP, Java, Ngeles, Nunda Tugas</p>
-      <p><b>Hobi:</b> Deploy web, gagal deploy, deploy lagi, nyalahin WiFi</p>
-      <p><b>Motto:</b> "Kalo error, ya udah, besok lagi."</p>
-    </div>
-  </section>
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">Portfolio — Contoh / Dummy</p>
+      <h1>arbagjava</h1>
+      <h2>Web Developer</h2>
+      <p class="intro">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+      </p>
+      <p class="meta">Bojonggede, Kabupaten Bogor — Indonesia<br>arbagjava@example.com — +62 812-0000-1234</p>
+    </section>
 
-  <!-- PROJECTS -->
-  <section id="projects" class="section">
-    <h2>Project Fiksi - Jangan Dipercaya</h2>
-    <p class="section-desc">Semua project di bawah ini TIDAK PERNAH ADA di dunia nyata. Clientnya fiksi, perusahaannya fiksi.</p>
+    <hr>
 
-    <div class="grid">
-      <div class="card">
-        <div class="tag">HTML + CSS</div>
-        <h3>Sistem Parkir UFO</h3>
-        <p>Dibuat untuk PT. Parkir Antar Galaksi Khayalan Tbk (Tidak Terdaftar). Fitur: parkir UFO, hitung biaya pake koin khayalan, struk keluar dalam bentuk asap.</p>
-        <p class="fake-note">Client: Bapak Alien - Kota Mars, Galaksi Khayalan</p>
-        <a href="#">Lihat Demo Palsu →</a>
+    <!-- TENTANG -->
+    <section id="tentang">
+      <h3>Tentang</h3>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      </p>
+      <p>
+        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      </p>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>PHP</li>
+        <li>Java</li>
+        <li>SQLite</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <!-- PENDIDIKAN -->
+    <section>
+      <h3>Pendidikan</h3>
+      <div class="item">
+        <div class="item-head">
+          <strong>SMK Fiksi Nusantara 1</strong>
+          <span>2022 — 2025</span>
+        </div>
+        <p class="item-sub">Jurusan Rekayasa Perangkat Lunak — Contoh</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <strong>Universitas Contoh Indonesia</strong>
+          <span>2025 — Sekarang</span>
+        </div>
+        <p class="item-sub">S1 Sistem Informasi — Contoh / Dummy</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- PENGALAMAN -->
+    <section id="pengalaman">
+      <h3>Pengalaman</h3>
+      <div class="item">
+        <div class="item-head">
+          <strong>Freelance Web Developer</strong>
+          <span>2024 — Sekarang</span>
+        </div>
+        <p class="item-sub">Studio Khayalan Digital — Contoh Perusahaan (Tidak Ada)</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <strong>Staff Admin & Input Data</strong>
+          <span>2023 — 2024</span>
+        </div>
+        <p class="item-sub">PT Contoh Sejahtera Abadi — Contoh Perusahaan (Tidak Ada)</p>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- PROYEK -->
+    <section id="proyek">
+      <h3>Proyek</h3>
+
+      <div class="item">
+        <div class="item-head">
+          <strong>01. Website Katalog Frozen Food</strong>
+          <span>HTML / CSS / JS</span>
+        </div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+        <a href="#">Lihat proyek →</a>
       </div>
 
-      <div class="card">
-        <div class="tag">PHP + CRUD</div>
-        <h3>Bagja Frozen - Versi Khayalan</h3>
-        <p>Web katalog ayam beku khayalan. Stoknya 999.999 karung, harganya Rp 1, pembelinya naga. Semua data di web ini adalah contoh, bukan jualan beneran.</p>
-        <p class="fake-note">Client: Toko Khayalan Sejahtera - Jalan Mimpi No. 123</p>
-        <a href="#">Lihat Demo Palsu →</a>
+      <div class="item">
+        <div class="item-head">
+          <strong>02. Sistem CRUD Stok Barang</strong>
+          <span>PHP / SQLite</span>
+        </div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        <a href="#">Lihat proyek →</a>
       </div>
 
-      <div class="card">
-        <div class="tag">Java + SQLite</div>
-        <h3>Aplikasi Kasir Warung Gaib</h3>
-        <p>Aplikasi kasir untuk warung yang bukanya cuma kalo ada kuntilanak lewat. Bisa catat hutang hantu, stoknya selalu ada tapi gak kelihatan.</p>
-        <p class="fake-note">Client: Mbak Kunti - Hutan Khayalan, Desa Halu</p>
-        <a href="#">Lihat Demo Palsu →</a>
+      <div class="item">
+        <div class="item-head">
+          <strong>03. Aplikasi Kasir Sederhana</strong>
+          <span>Java</span>
+        </div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim.</p>
+        <a href="#">Lihat proyek →</a>
       </div>
+    </section>
 
-      <div class="card">
-        <div class="tag">JS Only</div>
-        <h3>Keranjang Belanja Untuk Dinosaurus</h3>
-        <p>Web e-commerce khusus dinosaurus. Fitur keranjang, checkout via WA ke nomor 0812-0000-0000 (nomor palsu). Dinosaurus bisa order daging 1 ton.</p>
-        <p class="fake-note">Client: T-Rex Corp - Zaman Kapur, 65 Juta Tahun Lalu</p>
-        <a href="#">Lihat Demo Palsu →</a>
-      </div>
-    </div>
-  </section>
+    <hr>
 
-  <!-- CONTACT -->
-  <section id="contact" class="section contact">
-    <h2>Kontak Palsu - Jangan Dihubungi</h2>
-    <p>Semua kontak di bawah ini adalah contoh / dummy. Kalo lu hubungi, gak akan ada yang jawab karena nomornya gak ada.</p>
-    <div class="contact-box">
-      <p>📧 Email: halo@arbagjava.khayalan (domain khayalan)</p>
-      <p>📱 WA: 0812-0000-9999 (nomor contoh, bukan nomor asli)</p>
-      <p>📍 Alamat: Jalan Khayalan No. 999, Kota Imajinasi, Kode Pos 00000</p>
-      <p>🐙 GitHub: github.com/arbagjava-khayalan</p>
-    </div>
-    <p class="disclaimer">Disclaimer: Web ini dibuat hanya untuk latihan portfolio. Semua nama perusahaan, tempat, dan orang di sini adalah fiksi belaka. Jika ada kesamaan nama, itu kebetulan dan tidak disengaja.</p>
-  </section>
+    <!-- KONTAK -->
+    <section id="kontak">
+      <h3>Kontak</h3>
+      <p>Semua data di halaman ini adalah contoh / dummy untuk keperluan latihan portfolio.</p>
+      <table class="contact-table">
+        <tr><td>Email</td><td>arbagjava@example.com</td></tr>
+        <tr><td>Telepon</td><td>+62 812-0000-1234</td></tr>
+        <tr><td>Alamat</td><td>Jl. Contoh Raya No. 123, Bojonggede, Kab. Bogor 16922</td></tr>
+        <tr><td>GitHub</td><td>github.com/arbagjava-contoh</td></tr>
+        <tr><td>LinkedIn</td><td>linkedin.com/in/arbagjava-contoh</td></tr>
+      </table>
+      <p class="disclaimer">Catatan: Nama perusahaan, sekolah, alamat, nomor telepon, dan email di atas adalah contoh fiktif. Tidak merujuk ke perusahaan / institusi / orang yang sebenarnya ada.</p>
+    </section>
+
+  </main>
 
   <footer>
-    <p>© 2099 arbagjava.khayalan - Dibuat sambil rebahan. 100% Fiksi.</p>
+    <div class="container">
+      <p>© 2026 arbagjava — Portfolio Contoh</p>
+    </div>
   </footer>
 
 </body>
